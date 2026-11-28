@@ -28,7 +28,7 @@
   "featuredBadge": {
     "name": "Social Butterfly",
     "description": "Attended 4 WCS social events. Flutter flutter!!",
-    "image": "butterfly.png",
+    "image": "social_butterfly.png",
     "shape": "hexagon",
     "tier": 2
   },
